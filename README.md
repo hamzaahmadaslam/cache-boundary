@@ -97,7 +97,7 @@ problem, so the report says to purge it and to skip the cache for login and cart
 Needs Node.js 20 or later. There are no dependencies.
 
 ```sh
-npm install -g github:hamzaahmadaslam/cache-boundary
+npm install -g @hamzaahmadaslam/cache-boundary
 ```
 
 ## Usage

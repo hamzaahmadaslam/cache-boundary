@@ -1,5 +1,5 @@
 {
-  "name": "cache-boundary",
+  "name": "@hamzaahmadaslam/cache-boundary",
   "version": "1.0.0",
   "description": "Decides route by route whether a full-page cache may serve one anonymous visitor's copy of a page to everyone, from response headers, WordPress and WooCommerce markers and TypeSafe's Jev model.",
   "type": "module",
@@ -33,8 +33,11 @@
     "type": "git",
     "url": "git+https://github.com/hamzaahmadaslam/cache-boundary.git"
   },
-  "homepage": "https://github.com/hamzaahmadaslam/cache-boundary#readme",
+  "homepage": "https://hamzaahmadaslam.com/open-source/cache-boundary",
   "bugs": {
     "url": "https://github.com/hamzaahmadaslam/cache-boundary/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
